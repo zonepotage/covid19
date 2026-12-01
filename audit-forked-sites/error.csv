@@ -288,3 +288,43 @@ timestamp,url,exists,status
 2023-05-01T09:33:29+09:00,https://stopcovid19-kitakyushu.jp/,False,[Errno -2] Name or service not known
 2023-05-01T09:33:30+09:00,https://stopcovid19.code4saga.org/,False,[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1131)
 2023-05-01T09:33:31+09:00,https://oita.stopcovid19.jp/,False,"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'oita.stopcovid19.jp'. (_ssl.c:1131)"
+2026-12-01T23:01:19+09:00,https://stopcovid19.metro.tokyo.lg.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:01:21+09:00,https://stopcovid19.pref.aomori.lg.jp/,False,"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'stopcovid19.pref.aomori.lg.jp'. (_ssl.c:1131)"
+2026-12-01T23:03:37+09:00,https://covid19.codeforaomori.org/,False,[Errno 110] Connection timed out
+2026-12-01T23:03:57+09:00,https://covid19-daily-tohoku.news/,False,522
+2026-12-01T23:03:58+09:00,https://covid19-akita-cfa.netlify.app/,False,404
+2026-12-01T23:03:58+09:00,https://fukushima-covid19.firebaseapp.com/,False,404
+2026-12-01T23:03:58+09:00,https://stopcovid19-ibaraki.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:03:58+09:00,https://covid19-tochigi.netlify.com/,False,404
+2026-12-01T23:03:59+09:00,https://stopcovid19.pref.gunma.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:04:00+09:00,https://saitama.stopcovid19.jp/,False,[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1131)
+2026-12-01T23:04:00+09:00,https://covid19.civictech.chiba.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:04:01+09:00,https://yachiyo-covid19.netlify.app/,False,404
+2026-12-01T23:04:01+09:00,https://stopcovid19-shiroi.netlify.app/,False,404
+2026-12-01T23:04:03+09:00,https://www.pref.kanagawa.jp/osirase/1369/,False,403
+2026-12-01T23:04:03+09:00,https://covid19.yokohama/,False,[Errno -2] Name or service not known
+2026-12-01T23:04:19+09:00,https://niigata.stopcovid19.jp/,False,[Errno 104] Connection reset by peer
+2026-12-01T23:04:19+09:00,https://stopcovid19-toyama.netlify.app/,False,404
+2026-12-01T23:04:20+09:00,https://stopcovid19.pref.ishikawa.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:04:20+09:00,https://ishikawa-covid19.netlify.app/,False,404
+2026-12-01T23:04:20+09:00,https://covid19-fukui.com/,False,"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'covid19-fukui.com'. (_ssl.c:1131)"
+2026-12-01T23:04:21+09:00,https://covid19-nagano.info/,False,[Errno -2] Name or service not known
+2026-12-01T23:04:22+09:00,https://stopcovid19.city.shizuoka.lg.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:04:23+09:00,https://mie.stopcovid19.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:04:23+09:00,https://stopcovid19.pref.shiga.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:04:23+09:00,https://kyoto.stopcovid19.jp/,False,"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'kyoto.stopcovid19.jp'. (_ssl.c:1131)"
+2026-12-01T23:06:37+09:00,https://covid19-osaka.info/,False,[Errno 110] Connection timed out
+2026-12-01T23:06:38+09:00,https://stop-covid19-hyogo.org/,False,[Errno -2] Name or service not known
+2026-12-01T23:06:38+09:00,https://stopcovid19.wakayama.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:06:41+09:00,https://okayama.stopcovid19.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:06:41+09:00,https://hiroshima.stopcovid19.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:06:42+09:00,https://stopcovid19-hiroshima-city.hiroshima-cu.ac.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:06:43+09:00,https://covid19-yamaguchi.netlify.app/,False,"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'yamaguchi.stopcovid19.jp'. (_ssl.c:1131)"
+2026-12-01T23:06:43+09:00,https://kagawa.stopcovid19.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:06:43+09:00,https://covid19-kagawa.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:06:45+09:00,https://covid19-kochi.netlify.app/,False,404
+2026-12-01T23:09:01+09:00,https://fukuoka.stopcovid19.jp/,False,[Errno 110] Connection timed out
+2026-12-01T23:11:16+09:00,https://stopcovid19.codeforfukuoka.org/,False,[Errno 110] Connection timed out
+2026-12-01T23:11:16+09:00,https://stopcovid19-kitakyushu.jp/,False,[Errno -2] Name or service not known
+2026-12-01T23:13:31+09:00,https://stopcovid19.code4saga.org/,False,[Errno 110] Connection timed out
+2026-12-01T23:13:32+09:00,https://oita.stopcovid19.jp/,False,"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'oita.stopcovid19.jp'. (_ssl.c:1131)"
